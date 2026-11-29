@@ -1,1 +1,1 @@
-https://bumper-nor-request-consulting.trycloudflare.com
+https://api.trycloudflare.com
