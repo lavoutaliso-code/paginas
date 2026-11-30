@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://automated-mill-module-standings.trycloudflare.com
