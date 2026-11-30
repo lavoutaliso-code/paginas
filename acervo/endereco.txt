@@ -1,1 +1,1 @@
-https://overall-permits-cartridge-testing.trycloudflare.com
+https://api.trycloudflare.com
