@@ -1,1 +1,1 @@
-https://gods-stationery-offset-hair.trycloudflare.com
+https://api.trycloudflare.com
