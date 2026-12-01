@@ -1,1 +1,1 @@
-https://rapids-syndicate-psychological-lauren.trycloudflare.com
+https://api.trycloudflare.com
