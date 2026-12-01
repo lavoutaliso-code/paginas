@@ -1,1 +1,1 @@
-https://parent-trailers-divided-kidney.trycloudflare.com
+https://api.trycloudflare.com
