@@ -1,1 +1,1 @@
-https://griffin-opposition-drainage-limitation.trycloudflare.com
+https://api.trycloudflare.com
