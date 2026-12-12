@@ -1,1 +1,1 @@
-https://americans-ebook-leaf-crop.trycloudflare.com
+https://api.trycloudflare.com
