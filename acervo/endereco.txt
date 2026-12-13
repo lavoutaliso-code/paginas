@@ -1,1 +1,1 @@
-https://delete-circus-cited-members.trycloudflare.com
+https://api.trycloudflare.com
