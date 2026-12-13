@@ -1,1 +1,1 @@
-https://liable-hosts-worth-shield.trycloudflare.com
+https://api.trycloudflare.com
