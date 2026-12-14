@@ -1,1 +1,1 @@
-https://holidays-hayes-oklahoma-bullet.trycloudflare.com
+https://api.trycloudflare.com
