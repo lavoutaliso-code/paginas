@@ -1,1 +1,1 @@
-https://army-provides-existing-armstrong.trycloudflare.com
+https://api.trycloudflare.com
