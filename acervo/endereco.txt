@@ -1,1 +1,1 @@
-https://cancelled-transactions-authorized-helen.trycloudflare.com
+https://api.trycloudflare.com
