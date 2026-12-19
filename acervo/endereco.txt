@@ -1,1 +1,1 @@
-https://example-shelter-momentum-deemed.trycloudflare.com
+https://api.trycloudflare.com
