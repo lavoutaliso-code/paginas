@@ -1,1 +1,1 @@
-https://organizer-exports-collaboration-organizer.trycloudflare.com
+https://api.trycloudflare.com
