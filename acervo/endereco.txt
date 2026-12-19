@@ -1,1 +1,1 @@
-https://encryption-bio-marathon-period.trycloudflare.com
+https://api.trycloudflare.com
