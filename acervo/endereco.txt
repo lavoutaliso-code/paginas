@@ -1,1 +1,1 @@
-https://controls-subsidiaries-treo-hdtv.trycloudflare.com
+https://api.trycloudflare.com
