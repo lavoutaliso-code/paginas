@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://contract-ministry-poor-assure.trycloudflare.com
