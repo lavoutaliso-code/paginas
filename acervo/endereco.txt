@@ -1,1 +1,1 @@
-https://shelter-chef-tabs-wiki.trycloudflare.com
+https://api.trycloudflare.com
