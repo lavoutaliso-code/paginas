@@ -1,1 +1,1 @@
-https://revenues-pipes-transactions-control.trycloudflare.com
+https://api.trycloudflare.com
