@@ -1,1 +1,1 @@
-https://proteins-statute-survive-commissioner.trycloudflare.com
+https://api.trycloudflare.com
