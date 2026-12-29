@@ -1,1 +1,1 @@
-https://below-dust-consequence-buyers.trycloudflare.com
+https://api.trycloudflare.com
