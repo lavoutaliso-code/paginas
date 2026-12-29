@@ -1,1 +1,1 @@
-https://writings-synopsis-points-thousands.trycloudflare.com
+https://api.trycloudflare.com
