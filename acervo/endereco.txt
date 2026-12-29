@@ -1,1 +1,1 @@
-https://divine-codes-mistakes-density.trycloudflare.com
+https://api.trycloudflare.com
