@@ -1,1 +1,1 @@
-https://currently-analyst-sensitive-priced.trycloudflare.com
+https://api.trycloudflare.com
