@@ -1,1 +1,1 @@
-https://bios-pierre-extent-cet.trycloudflare.com
+https://api.trycloudflare.com
