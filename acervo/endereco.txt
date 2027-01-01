@@ -1,1 +1,1 @@
-https://hero-qty-tea-listings.trycloudflare.com
+https://api.trycloudflare.com
