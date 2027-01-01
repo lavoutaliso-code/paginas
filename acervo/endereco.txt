@@ -1,1 +1,1 @@
-https://quoted-walter-cure-beverage.trycloudflare.com
+https://api.trycloudflare.com
