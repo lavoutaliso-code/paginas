@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://pads-spread-companion-cast.trycloudflare.com
